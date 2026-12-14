@@ -2,7 +2,7 @@
 # Accessible AI Avatar & Human-in-the-Loop Control Layer
 **Author & Principal Architect:** Francesco Santo Giunta  
 **Date:** December 2026  
-**Contact:** franj700@yahoo.it *(Working language: Italian only / Lingua di lavoro: solo italiano)*  
+**Contact:** fra2171972 [at] gmail.com *(Working language: Italian only / Lingua di lavoro: solo italiano)*  
 **License:** Apache 2.0 / Creative Commons Attribution 4.0 (CC-BY 4.0) — *Mandatory formal attribution to Francesco Santo Giunta required in all derivative works, documentation, and credits.*
 
 ---
